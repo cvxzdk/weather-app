@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  /* Colors */
+  --color-bg-primary:     #3c4856;
+  --color-bg-secondary:   #111d29;
+  --color-text-primary:   #ffffff;
+  --color-text-secondary: #f0f4f8;
+  --color-text-tertiary:  #a8b8c8;
+  --color-accent:         #1a2d3d;
+  --color-accent-hover:   #0f1e2b;
+  --color-success:        #3dba7a;
+  --color-error:          #e05555;
+  --color-warning:        #f0a500;
+  --color-border:         #2a3744;
+
+  /* Fonts */
+  --font-display: 'Google Sans ', sans-serif;
+  --font-body:    'Google Sans Flex', sans-serif;
+  --font-mono:    'Roboto', sans-serif;
+}
