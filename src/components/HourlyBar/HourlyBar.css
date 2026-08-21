@@ -1,0 +1,67 @@
+.hourly-bar {
+  height: 100;
+  width: 100%;
+  max-width: 800px;
+  background-color: var(--color-bg-secondary);
+  border-radius: var(--radius-lg);
+  padding: 9px 6px;
+  box-sizing: border-box;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.hourly-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.hourly-bar__list {
+  display: flex;
+  gap: 0;
+  width: max-content;
+}
+
+.hourly-bar__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 8px;
+  border-radius: var(--radius-md);
+  transition: background 0.15s;
+  min-width: 72px;
+}
+
+.hourly-bar__item:hover {
+  background-color: var(--color-accent);
+}
+
+.hourly-bar__temp {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: 400;
+  color: var(--color-text-primary);
+}
+
+.hourly-bar__precip {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: #4fc3f7;
+  height: 18px;
+  line-height: 18px;
+}
+
+.hourly-bar__precip-placeholder {
+  height: 18px;
+}
+
+.hourly-bar__icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.hourly-bar__time {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-text-tertiary);
+}

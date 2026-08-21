@@ -15,7 +15,7 @@
   --color-border:         #2a3744;
 
   /* Fonts */
-  --font-display: 'Google Sans ', sans-serif;
-  --font-body:    'Google Sans Flex', sans-serif;
+  --font-display: 'Google Sans flex', sans-serif;
+  --font-body:    'Google Sans', sans-serif;
   --font-mono:    'Roboto', sans-serif;
 }

@@ -1,0 +1,110 @@
+/* ─── Main Card ─────────────────────────────────────────────── */
+.main-card {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 22 / 8;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ─── Overlay ───────────────────────────────────────────────── */
+.main-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,.1), rgba(0,0,0,.35));
+}
+
+/* ─── Content ───────────────────────────────────────────────── */
+.main-card__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 100%;
+  height: 100%;
+  padding: 20px 24px;
+  box-sizing: border-box;
+  color: #fff;
+}
+
+/* ─── "Now" label ───────────────────────────────────────────── */
+.main-card__now {
+  font-size: 1rem;
+  font-weight: 500;
+  color: rgba(255,255,255,.9);
+  margin-left: 3px;
+}
+
+/* ─── Body ──────────────────────────────────────────────────── */
+.main-card__body {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  padding-top: 10px;
+}
+
+/* ─── Left col ──────────────────────────────────────────────── */
+.main-card__left {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.main-card__temp-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: -7px;
+  margin-left: 8px;
+}
+
+.main-card__temp {
+  font-family: var(--font-display);
+  font-size: 6rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.main-card__icon {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  margin-right: 5;
+}
+
+.main-card__minmax {
+    margin-left: 3px;
+  display: flex;
+  gap: 8px;
+  font-size: 1rem;
+  color: rgba(255,255,255,.8);
+}
+
+/* ─── Right col ─────────────────────────────────────────────── */
+.main-card__right {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.main-card__description {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  color: rgba(255,255,255,.95);
+}
+
+.main-card__feels {
+  margin: 0;
+  font-size: 0.95rem;
+  color: rgba(255,255,255,.75);
+}
